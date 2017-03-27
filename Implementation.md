@@ -1,4 +1,4 @@
-To implement Custom Achievements into your mod.txt : 
+To implement Custom Achievements, add this into your mod.txt : 
 
 ```JSON
 "libraries" : [
