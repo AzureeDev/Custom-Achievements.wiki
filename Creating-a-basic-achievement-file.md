@@ -29,3 +29,4 @@ Let's now get your achievement files. They have to be placed in the folder you s
 `texture` is not implemented yet, it will be for a future achievement icon system.
 
 You can add more custom parameters if you need them.
+Once you're done, save it as **your_achievement_id.json**.
