@@ -1,9 +1,13 @@
-To implement Custom Achievements into your mod : 
+To implement Custom Achievements into your mod.txt : 
 
-```LUA
-if CustomAchievement then 
-    -- we can add the functions related to the API here
-end
+```JSON
+"libraries" : [
+  {
+    "display_name" : "CustomAchievement",
+    "identifier" : "CSTMACH",
+    "optional" : "false"
+  }
+],
 ```
 
-Nothing else needed. I suggest you to get that in your main mod file.
+Nothing else needed. Up to you to change the `optional` value to `true` or `false`.
