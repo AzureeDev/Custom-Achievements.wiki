@@ -11,3 +11,5 @@ To implement Custom Achievements into your mod.txt :
 ```
 
 Nothing else needed. Up to you to change the `optional` value to `true` or `false`.
+
+The global variable name is `CustomAchievements`.
