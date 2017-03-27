@@ -20,7 +20,7 @@ Let's now get your achievement files. They have to be placed in the folder you s
 
 `desc` is the localized string for the description of your achievement.
 
-`number` is a optional option for achievements which need to count things.
+`number` is an optional option for achievements which need to count things.
 
 `displayed` is the boolean that turns into `true` when the player has been notified of the unlock of his achievement.
 
