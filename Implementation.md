@@ -3,9 +3,9 @@ To implement Custom Achievements, add this into your mod.txt :
 ```JSON
 "libraries" : [
   {
-    "display_name" : "CustomAchievement",
-    "identifier" : "CSTMACH",
-    "optional" : "false"
+     "display_name" : "Custom Achievements API",
+     "identifier" : "CSTMACH",
+     "optional" : "true"
   }
 ],
 ```
