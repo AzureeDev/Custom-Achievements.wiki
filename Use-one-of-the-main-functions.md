@@ -19,12 +19,13 @@ Will increase the `number` key by 1.
    "name":"my_hard_achievement_name",
    "desc":"my_hard_achievement_desc",
    "number":1,
+   "goal":10,
    "displayed":false,
    "unlocked":false,
    "texture":"texture_file"
 }
 ```
-
+If the goal is reached ( `>=` ), the achievement will automatically unlocks.
 This function includes already the load and save of the achievement, so you don't need to call others functions.
 
 ##  CustomAchievement:DecreaseCounter(id_achievement, amount, prevent_negative)
