@@ -11,6 +11,19 @@ if my_condition == true then
     -- It will increase the achievement "my_hard_achievement" number parameter by one.
 end
 ```
+Will increase the `number` key by 1.
+
+```JSON
+{
+   "id":"my_hard_achievement_id",
+   "name":"my_hard_achievement_name",
+   "desc":"my_hard_achievement_desc",
+   "number":1,
+   "displayed":false,
+   "unlocked":false,
+   "texture":"texture_file"
+}
+```
 
 This function includes already the load and save of the achievement, so you don't need to call others functions.
 
