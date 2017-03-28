@@ -9,7 +9,7 @@ Let's now get your achievement files. They have to be placed in the **Custom Ach
    "goal":10,
    "displayed":false,
    "unlocked":false,
-   "texture":"texture_file"
+   "texture":"default"
 }
 ```
 
@@ -29,7 +29,7 @@ Let's now get your achievement files. They have to be placed in the **Custom Ach
 
 `unlocked` is the boolean that determine if the achievement is completed or not.
 
-`texture` is not implemented yet, it will be for a future achievement icon system.
+`texture` is the icon of your achievement. It will appear in the menu. `default` is the default image.
 
 You can add more custom parameters if you need them.
 
