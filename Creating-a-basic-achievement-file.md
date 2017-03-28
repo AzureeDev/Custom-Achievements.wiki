@@ -1,4 +1,4 @@
-Let's now get your achievement files. They have to be placed in the folder you specified with `CustomAchievement:_set_json_directory`.
+Let's now get your achievement files. They have to be placed in the **Custom Achievements Addons** folder.
 
 ```JSON
 {
