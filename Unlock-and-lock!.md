@@ -1,0 +1,10 @@
+Now the fun part: Unlock the achievement
+
+## CustomAchievement:Unlock(id_achievement)
+
+It will automatically set the `unlocked` json key to `true`, and display a message in the menu. Once the player saw the message, `displayed` key will turn to `true` as well.
+
+
+## CustomAchievement:Lock(id_achievement)
+
+You can also lock an achievement with this function. It will reset the `number` key to 0, and set `displayed` and `unlocked` to `false`. You need to create a custom lock function if you are using different json keys.
