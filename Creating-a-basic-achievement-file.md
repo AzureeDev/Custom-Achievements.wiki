@@ -6,6 +6,7 @@ Let's now get your achievement files. They have to be placed in the folder you s
    "name":"achievement_name",
    "desc":"achievement_desc",
    "number":0,
+   "goal":10,
    "displayed":false,
    "unlocked":false,
    "texture":"texture_file"
@@ -21,6 +22,8 @@ Let's now get your achievement files. They have to be placed in the folder you s
 `desc` is the localized string for the description of your achievement.
 
 `number` is an optional option for achievements which need to count things.
+
+`goal` is an optional option, if `number` reach `goal`, the achievement unlocks.
 
 `displayed` is the boolean that turns into `true` when the player has been notified of the unlock of his achievement.
 
