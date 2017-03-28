@@ -1,10 +1,11 @@
-Let's now get your achievement files. They have to be placed in the **Custom Achievements Addons** folder.
+Let's now get your achievement files. They have to be placed in **mods/Custom Achievements Addons** folder.
 
 ```JSON
 {
    "id":"achievement_uniq_id",
    "name":"achievement_name",
    "desc":"achievement_desc",
+   "objective":"achievement_objective",
    "number":0,
    "goal":10,
    "displayed":false,
@@ -20,6 +21,8 @@ Let's now get your achievement files. They have to be placed in the **Custom Ach
 `name` is the localized string for the title of your achievement.
 
 `desc` is the localized string for the description of your achievement.
+
+`objective` is the localized string for the objective description in the menu.
 
 `number` is an optional option for achievements which need to count things.
 
