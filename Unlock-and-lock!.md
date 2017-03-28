@@ -2,7 +2,7 @@ Now the fun part: Unlock the achievement
 
 ## CustomAchievement:Unlock(id_achievement)
 
-It will automatically set the `unlocked` json key to `true`, and display a message in the menu. Once the player saw the message, `displayed` key will turn to `true` as well.
+It will automatically set the `unlocked` json key to `true`, and display messages in-game. Once the player saw the messages, `displayed` key will turn to `true` as well.
 
 **NOTE:** When the achievement is unlocked, the `number` json key will not increase or decrease anymore!
 
