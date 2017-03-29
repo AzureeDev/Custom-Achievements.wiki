@@ -16,11 +16,12 @@ Let's now get your achievement files. They have to be placed in **mods/Custom Ac
 
 ***
 
+### Note: Your achievement file must at least include all of these to avoid crashes.
 `id` is a unique identifier for your achievement.
 
 `name` is the localized string for the title of your achievement.
 
-`desc` is the localized string for the description of your achievement.
+`desc` is the localized string for the description of your achievement. 
 
 `objective` is the localized string for the objective description in the menu.
 
