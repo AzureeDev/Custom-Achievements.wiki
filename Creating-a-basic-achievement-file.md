@@ -33,7 +33,7 @@ Let's now get your achievement files. They have to be placed in **mods/Custom Ac
 
 `unlocked` is the boolean that determine if the achievement is completed or not.
 
-`texture` is the preview image name of your achievement. It will appear in the menu. `default` is the default image. To add a custom preview image, you have to add your own assets with BeardLib and then placing them into `guis/textures/mods/CustomAchievement/`.
+`texture` is the preview image name of your achievement. It will appear in the menu. `default` is the default image. Only the name of your image is needed here, **do not add the whole path!** To add a custom preview image, you have to add your own assets with BeardLib by creating your own folder in mod_overrides and then placing them into `guis/textures/mods/CustomAchievement/`.
 
 You can add more custom parameters if you need them.
 
