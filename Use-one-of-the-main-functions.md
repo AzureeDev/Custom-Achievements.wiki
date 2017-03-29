@@ -41,3 +41,29 @@ if my_condition == true then
     -- so the value can go below zero. Turn the boolean on true to prevent that and set the minimal number to 0.
 end
 ```
+
+##  CustomAchievement:isHeistCompleted(id_achievement, id_level, id_diff)
+This function will unlock the achievement if the player is playing on the heist `id_level` and on the difficulty `id_diff`.
+
+You need to create a file in your mod hooked into missionendscreen.lua ( `lib/states/missionendstate` )
+
+Then, include all your achievements into this hook:
+
+```LUA
+Hooks:PostHook( MissionEndState, "at_enter", "Unique_Function_Name", function(self)
+	CustomAchievement:isHeistCompleted("id_achievement", "jewelry_store", "hard")
+end)
+```
+
+The 3 next functions will need the same hooked functions.
+
+## CustomAchievement:isHeistCountCompleted(id_achievement, id_level, id_diff, amount)
+Same as above, but with a counter. Once `goal` in the JSON file is reached, it unlocks the achievement. Every finished heists will increase `number` by 1.
+
+
+## CustomAchievement:isDifficultyCompleted(id_achievement, id_diff)
+This function checks if the player finished any heist on the difficulty `id_diff`. If he succeed, the achievement is unlocked.
+
+
+## CustomAchievement:isDifficultyCountCompleted(id_achievement, id_diff)
+Same as `isDifficultyCompleted` but with a counter. Once `goal` in the JSON file is reached, it unlocks the achievement. Every finished heists will increase `number` by 1.
