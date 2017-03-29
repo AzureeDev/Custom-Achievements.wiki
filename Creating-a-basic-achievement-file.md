@@ -27,7 +27,7 @@ Let's now get your achievement files. They have to be placed in **mods/Custom Ac
 
 `number` is an optional option for achievements which need to count things.
 
-`goal` is an optional option, if `number` reach `goal`, the achievement unlocks.
+`goal` is an optional option, if `number` reach `goal`, the achievement unlocks. Setting this value to `0` will hide the counter under the objective text.
 
 `displayed` is the boolean that turns into `true` when the player has been notified of the unlock of his achievement.
 
