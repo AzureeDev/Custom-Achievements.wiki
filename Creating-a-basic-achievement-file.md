@@ -21,9 +21,9 @@ Let's now get your achievement files. They have to be placed in **mods/Custom Ac
 
 `name` is the localized string for the title of your achievement.
 
-`desc` is the localized string for the description of your achievement. 
+`desc` is the localized string for the description of your achievement.
 
-`objective` is the localized string for the objective description in the menu.
+`objective` is the localized string for the objective description in the menu. It will appear in the game chat too when the achievement is unlocked.
 
 `number` is an optional option for achievements which need to count things.
 
