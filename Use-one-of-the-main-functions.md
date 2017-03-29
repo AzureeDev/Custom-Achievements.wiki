@@ -57,7 +57,7 @@ end)
 
 The 3 next functions will need the same hooked functions.
 
-## CustomAchievement:isHeistCountCompleted(id_achievement, id_level, id_diff, amount)
+## CustomAchievement:isHeistCountCompleted(id_achievement, id_level, id_diff)
 Same as above, but with a counter. Once `goal` in the JSON file is reached, it unlocks the achievement. Every finished heists will increase `number` by 1.
 
 
