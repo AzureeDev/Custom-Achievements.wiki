@@ -42,6 +42,9 @@ if my_condition == true then
 end
 ```
 
+***
+
+
 ##  CustomAchievement:isHeistCompleted(id_achievement, id_level, id_diff)
 This function will unlock the achievement if the player is playing on the heist `id_level` and on the difficulty `id_diff`.
 
@@ -67,3 +70,50 @@ This function checks if the player finished any heist on the difficulty `id_diff
 
 ## CustomAchievement:isDifficultyCountCompleted(id_achievement, id_diff)
 Same as `isDifficultyCompleted` but with a counter. Once `goal` in the JSON file is reached, it unlocks the achievement. Every finished heists will increase `number` by 1.
+
+
+***
+
+
+## CustomAchievement:isPrimaryWeaponEquipped(id_achievement, id_weapon)
+This function will unlock the achievement if `id_weapon` is equipped by the player. `id_weapon` has to be a primary weapon! **Compatible with custom weapons.**
+
+## CustomAchievement:isPrimaryWeaponCountEquipped(id_achievement, id_weapon)
+Same as `isPrimaryWeaponEquipped` but with a counter. Once `goal` is reached, the achievement unlocks. `id_weapon` has to be a primary weapon! **Compatible with custom weapons.**
+
+## CustomAchievement:isSecondaryWeaponEquipped(id_achievement, id_weapon)
+This function will unlock the achievement if `id_weapon` is equipped by the player. `id_weapon` has to be a secondary weapon! **Compatible with custom weapons.**
+
+## CustomAchievement:isSecondaryWeaponCountEquipped(id_achievement, id_weapon)
+Same as `isSecondaryWeaponEquipped` but with a counter. Once `goal` is reached, the achievement unlocks. `id_weapon` has to be a secondary weapon! **Compatible with custom weapons.**
+
+## CustomAchievement:AddKillsByWeaponTotal(id_achievement, id_weapon)
+This will increase `number` with the number of kills the player made. You need to hook it either here:
+```LUA
+-- lib/states/missionendstate
+Hooks:PostHook( MissionEndState, "at_enter", "uniq_function_name", function(self)
+	CustomAchievement:AddKillsByWeaponTotal("achiev_name", "awpgear")
+end)
+```
+or in any other function that the game checks every seconds. **Compatible with custom weapons.**
+
+## CustomAchievement:isKillsFilledByWeaponSession(id_achievement, id_weapon)
+Almost the same as above, but doesn't store the value once the heist is done. The kills must be filled before the end to trigger the unlock.
+
+## CustomAchievement:AddKillsByWeaponTotalOnMap(id_achievement, id_weapon, id_level)
+Same as `AddKillsByWeaponTotal` but include a specified map into the condition to unlock it.
+
+## CustomAchievement:isKillsFilledByWeaponSessionOnMap(id_achievement, id_weapon, id_level)
+Same as `isKillsFilledByWeaponSession` but include a specified map into the condition to unlock it.
+
+## CustomAchievement:AddKillsByWeaponTotalOnDifficulty(id_achievement, id_weapon, id_diff)
+Same as `AddKillsByWeaponTotal` but include a specified difficulty into the condition to unlock it.
+
+## CustomAchievement:isKillsFilledByWeaponSessionOnDifficulty(id_achievement, id_weapon, id_diff)
+Same as `isKillsFilledByWeaponSession` but include a specified difficulty into the condition to unlock it.
+
+## CustomAchievement:AddKillsByWeaponTotalOnMapAndDifficulty(id_achievement, id_weapon, id_level, id_diff)
+Combines `AddKillsByWeaponTotalOnMap` and `AddKillsByWeaponTotalOnDifficulty` into one function.
+
+## CustomAchievement:isKillsFilledByWeaponSessionOnMapAndDifficulty(id_achievement, id_weapon, id_level, id_diff)
+Combines `isKillsFilledByWeaponSessionOnMap` and `isKillsFilledByWeaponSessionOnDifficulty` into one function.
