@@ -1,3 +1,5 @@
+##  **You do not need to use these functions if you are using the base functions of this mod.**
+
 There is the main functions to use the achievement data properly.
 
 ## CustomAchievement:Load(id_achievement)
