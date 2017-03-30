@@ -7,5 +7,5 @@
 ***
 
 ### Utilities
-[Difficulty IDs](https://github.com/Nepgearsy/Custom-Achievements/wiki/Difficulty-IDs)
-[Rewards](https://github.com/Nepgearsy/Custom-Achievements/wiki/Rewards)
+* [Difficulty IDs](https://github.com/Nepgearsy/Custom-Achievements/wiki/Difficulty-IDs)
+* [Rewards](https://github.com/Nepgearsy/Custom-Achievements/wiki/Rewards)
