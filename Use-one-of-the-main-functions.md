@@ -118,3 +118,9 @@ Combines `AddKillsByWeaponTotalOnMap` and `AddKillsByWeaponTotalOnDifficulty` in
 
 ### CustomAchievement:isKillsFilledByWeaponSessionOnMapAndDifficulty(id_achievement, id_weapon, id_level, id_diff)
 Combines `isKillsFilledByWeaponSessionOnMap` and `isKillsFilledByWeaponSessionOnDifficulty` into one function.
+
+### CustomAchievement:WeaponEquippedOnDiff(ach_id, weapon_id, diff_id)
+This function unlocks the achievement if the player finish a heist on `diff_id` difficulty and with the weapon `weapon_id`.
+
+### CustomAchievement:WeaponEquippedOnMapAndDiff(ach_id, id_level, weapon_id, diff_id)
+This function unlocks the achievement if the player finish a heist on the `id_level` level ID, `diff_id` difficulty, with the weapon `weapon_id`.
