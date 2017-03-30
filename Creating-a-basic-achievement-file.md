@@ -44,6 +44,6 @@ Let's now get your achievement files. They have to be placed in **mods/Custom Ac
 
 `hidden` will determine if the achievements infos will be hidden to the player until he unlocks it.
 
-You can add more custom parameters if you need them.
+***
 
-Once you're done, save it as **your_achievement_id.json**.
+You can add more custom parameters if you need them. Once you're done, save it as **your_achievement_id.json**.
