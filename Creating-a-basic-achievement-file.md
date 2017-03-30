@@ -6,6 +6,8 @@ Let's now get your achievement files. They have to be placed in **mods/Custom Ac
    "name":"achievement_name",
    "desc":"achievement_desc",
    "objective":"achievement_objective",
+   "reward_type":"none",
+   "reward_amount":0,
    "number":0,
    "goal":10,
    "displayed":false,
@@ -24,6 +26,10 @@ Let's now get your achievement files. They have to be placed in **mods/Custom Ac
 `desc` is the localized string for the description of your achievement.
 
 `objective` is the localized string for the objective description in the menu. It will appear in the game chat too when the achievement is unlocked.
+
+`reward_type` is an optional option, if your achievements give rewards to the player. See more [here](https://github.com/Nepgearsy/Custom-Achievements/wiki/Rewards)
+
+`reward_amount` is an optional option, to set the amount of cash, CCs, EXP...
 
 `number` is an optional option for achievements which need to count things.
 
