@@ -3,6 +3,10 @@ There is some limitations to prevent abusive numbers.
 
 This has to be in the achievement JSON file along with `reward_amount`.
 
+## "reward_type" : "none" or nothing
+
+Disable rewards for this achievement.
+
 ## "reward_type" : "money"
 
 Gives money to the player. Maximum value is 1,000,000. Any values above will set it to the maximum.
