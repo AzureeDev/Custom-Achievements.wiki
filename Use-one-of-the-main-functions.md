@@ -74,6 +74,7 @@ Same as `isDifficultyCompleted` but with a counter. Once `goal` in the JSON file
 
 ***
 
+> For the following functions, `id_weapon` must be the unit name. For example, the AWP custom weapon ID here is `"awpgear"`, and not `"wpn_fps_snp_awpgear"`.
 
 ### CustomAchievement:isPrimaryWeaponEquipped(id_achievement, id_weapon)
 This function will unlock the achievement if `id_weapon` is equipped by the player. `id_weapon` has to be a primary weapon! **Compatible with custom weapons.**
