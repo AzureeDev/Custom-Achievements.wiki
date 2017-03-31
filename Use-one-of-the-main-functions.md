@@ -124,3 +124,25 @@ This function unlocks the achievement if the player finish a heist on `diff_id` 
 
 ### CustomAchievement:WeaponEquippedOnMapAndDiff(ach_id, id_level, weapon_id, diff_id)
 This function unlocks the achievement if the player finish a heist on the `id_level` level ID, `diff_id` difficulty, with the weapon `weapon_id`.
+
+### CustomAchievement:isSpecialKilled(id_achievement, id_special, data)
+> `data` variable is used by StatisticsManager:killed(data). You need to hook the next functions having `data` into that.
+
+This function will unlock the achievement if `goal` is reached by killing the special unit `id_special`. **You must hook it to StatisticsManager:killed(data)**
+
+### CustomAchievement:isSpecialKilledWithWeapon(id_achievement, id_weapon, id_special, data)
+Same as `isSpecialKilled` but with a specific weapon. **Compatible with custom weapons.**
+
+> Quick reminder: `id_weapon` must be the unit name. For example, the AWP custom weapon ID here is `"awpgear"`, and not `"wpn_fps_snp_awpgear"`.
+
+### CustomAchievement:isSpecialKilledOnMap(id_achievement, id_map, id_special, data)
+Same as `isSpecialKilled` but must be on a specific map.
+
+### CustomAchievement:isSpecialKilledOnDifficulty(id_achievement, id_diff, id_special, data)
+Same as `isSpecialKilled` but must be on a specific difficulty.
+
+### CustomAchievement:isSpecialKilledOnMapWithWeapon(id_achievement, id_map, id_weapon, id_special, data)
+Combines `isSpecialKilledOnMap` and `isSpecialKilledWithWeapon`.
+
+### CustomAchievement:isSpecialKilledOnMapAndDifficultyWithWeapon(id_achievement, id_map, id_diff, id_weapon, id_special, data)
+Combines `isSpecialKilledOnMap`, `isSpecialKilledWithWeapon`, and `isSpecialKilledOnDifficulty`. 
