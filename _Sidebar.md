@@ -10,3 +10,4 @@
 ### Utilities
 * [Difficulty IDs](https://github.com/Nepgearsy/Custom-Achievements/wiki/Difficulty-IDs)
 * [Rewards](https://github.com/Nepgearsy/Custom-Achievements/wiki/Rewards)
+* [Simple Functions](https://github.com/Nepgearsy/Custom-Achievements/wiki/Simple-Functions)
