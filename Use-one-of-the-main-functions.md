@@ -1,6 +1,6 @@
 You can use one of the functions I've already done to use them directly in your mod. These are listed below:
 
-###  CustomAchievement:IncreaseCounter(id_achievement, amount)
+### CustomAchievement:IncreaseCounter(id_achievement, amount)
 This function increases the `number` parameter by `amount`.
 
 Example:
