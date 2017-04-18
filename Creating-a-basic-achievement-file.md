@@ -5,6 +5,7 @@ Let's now get your achievement files. They have to be placed in **mods/Custom Ac
    "id":"achievement_uniq_id",
    "name":"achievement_name",
    "desc":"achievement_desc",
+   "rank":"bronze",
    "objective":"achievement_objective",
    "reward_type":"none",
    "reward_amount":0,
@@ -25,6 +26,8 @@ Let's now get your achievement files. They have to be placed in **mods/Custom Ac
 `name` is the localized string for the title of your achievement.
 
 `desc` is the localized string for the description of your achievement.
+
+`rank` is the achievement rank. Can be nothing, `bronze`, `silver`, `gold`, or `platinum`. See more [here](https://github.com/Nepgearsy/Custom-Achievements/wiki/Achievement-Ranks)
 
 `objective` is the localized string for the objective description in the menu. It will appear in the game chat too when the achievement is unlocked.
 
